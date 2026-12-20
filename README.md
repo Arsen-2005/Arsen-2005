@@ -44,7 +44,7 @@
 ### :zap: Ակտիվություն
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Calm Mood Desktop v0.4.2](https://github.com/Calm-Mood/calm-mood-desktop/releases/tag/v0.4.2) in [Calm-Mood/calm-mood-desktop](https://github.com/Calm-Mood/calm-mood-desktop)
+1. 🚀 Published release [Medviser Release Candidate 1](https://github.com/Medviser/medviser/releases/tag/v1.0.0-rc.1) in [Medviser/medviser](https://github.com/Medviser/medviser)
 2. 🚀 Published release [Calm Mood Desktop v0.2.1](https://github.com/Calm-Mood/calm-mood-desktop/releases/tag/v0.2.1) in [Calm-Mood/calm-mood-desktop](https://github.com/Calm-Mood/calm-mood-desktop)
 3. 🚀 Published release [Calm Mood Desktop v0.2.0](https://github.com/Calm-Mood/calm-mood-desktop/releases/tag/v0.2.0) in [Calm-Mood/calm-mood-desktop](https://github.com/Calm-Mood/calm-mood-desktop)
 4. 🚀 Published release [Calm Mood Desktop v0.1.0](https://github.com/Calm-Mood/calm-mood-desktop/releases/tag/v0.1.0) in [Calm-Mood/calm-mood-desktop](https://github.com/Calm-Mood/calm-mood-desktop)
